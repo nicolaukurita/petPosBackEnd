@@ -17,5 +17,5 @@ public class OrderDTO {
     @JsonProperty("cart")
     private List<CartDTO> cartDTO;
     private BigDecimal totalAmount;
-    private String PaymentMethod;
+    private String paymentMethod;
 }
